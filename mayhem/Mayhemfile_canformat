@@ -1,0 +1,10 @@
+project: savantenvs/Open-Vehicle-Monitoring-System-3
+target: canformat
+duration: 1200
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_canformat
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/canformat/testsuite

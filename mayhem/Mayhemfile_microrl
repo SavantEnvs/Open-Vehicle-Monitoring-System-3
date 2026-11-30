@@ -1,0 +1,7 @@
+project: savantenvs/Open-Vehicle-Monitoring-System-3
+target: microrl
+duration: 1200
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_microrl
+    libfuzzer: true
+    timeout: 5

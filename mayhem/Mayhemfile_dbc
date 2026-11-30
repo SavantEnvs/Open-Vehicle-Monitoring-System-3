@@ -1,0 +1,11 @@
+project: savantenvs/Open-Vehicle-Monitoring-System-3
+target: dbc
+duration: 1200
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_dbc
+    libfuzzer: true
+    timeout: 5
+    dictionary: /mayhem/mayhem/dbc/dbc.dict
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dbc/testsuite
